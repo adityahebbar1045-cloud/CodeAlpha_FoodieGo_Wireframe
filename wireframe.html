@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Task 1 – E-Commerce App Wireframes | CodeAlpha</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Arial, sans-serif; background: #f5f5f5; color: #222; padding: 40px 20px; }
+  h1 { font-size: 28px; text-align: center; margin-bottom: 6px; color: #111; }
+  .subtitle { text-align: center; color: #777; font-size: 14px; margin-bottom: 40px; }
+  .badge { display: inline-block; background: #222; color: #fff; font-size: 11px; padding: 3px 10px; border-radius: 4px; margin-bottom: 40px; }
+  .section-title { font-size: 13px; font-weight: bold; letter-spacing: .08em; text-transform: uppercase; color: #888; margin-bottom: 16px; border-bottom: 1px solid #ddd; padding-bottom: 6px; }
+  .screens-row { display: flex; flex-wrap: wrap; gap: 32px; justify-content: center; margin-bottom: 48px; }
+  .screen-wrap { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+  .screen-label { font-size: 12px; font-weight: bold; color: #555; text-transform: uppercase; letter-spacing: .06em; }
+  /* Phone frame */
+  .phone { width: 220px; background: #fff; border: 2.5px solid #333; border-radius: 28px; padding: 14px 10px; min-height: 420px; position: relative; overflow: hidden; box-shadow: 4px 4px 0 #ccc; }
+  .notch { width: 70px; height: 14px; background: #333; border-radius: 7px; margin: 0 auto 12px; }
+  /* Wireframe elements */
+  .wf-bar { background: #e0e0e0; border-radius: 4px; height: 12px; margin-bottom: 6px; }
+  .wf-bar.dark { background: #333; }
+  .wf-box { background: #e8e8e8; border: 1.5px solid #bbb; border-radius: 6px; margin-bottom: 8px; display: flex; align-items: center; justify-content: center; font-size: 10px; color: #888; }
+  .wf-box.img { background: repeating-linear-gradient(45deg, #ddd 0, #ddd 4px, #eee 4px, #eee 8px); }
+  .wf-circle { background: #e0e0e0; border: 1.5px solid #bbb; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 9px; color: #888; }
+  .wf-btn { background: #333; border-radius: 6px; height: 28px; display: flex; align-items: center; justify-content: center; font-size: 10px; color: #fff; margin-bottom: 8px; }
+  .wf-btn.outline { background: #fff; border: 1.5px solid #333; color: #333; }
+  .wf-nav { display: flex; justify-content: space-around; padding-top: 10px; border-top: 1.5px solid #ddd; margin-top: 10px; }
+  .wf-nav-item { display: flex; flex-direction: column; align-items: center; gap: 3px; }
+  .wf-nav-icon { width: 20px; height: 16px; background: #ccc; border-radius: 3px; }
+  .wf-nav-icon.active { background: #333; }
+  .wf-nav-text { width: 28px; height: 7px; background: #ccc; border-radius: 3px; }
+  .row { display: flex; gap: 8px; margin-bottom: 8px; }
+  .row > * { flex: 1; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 8px; }
+  .annotation { font-size: 10px; color: #999; max-width: 220px; text-align: center; line-height: 1.5; }
+  /* Info panel */
+  .info-panel { background: #fff; border: 1.5px solid #ddd; border-radius: 10px; padding: 20px 24px; max-width: 800px; margin: 0 auto 48px; }
+  .info-panel h2 { font-size: 16px; margin-bottom: 12px; }
+  .info-panel p { font-size: 13px; color: #555; line-height: 1.7; margin-bottom: 8px; }
+  .flow-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 32px; justify-content: center; }
+  .flow-box { background: #fff; border: 1.5px solid #333; border-radius: 8px; padding: 8px 14px; font-size: 12px; font-weight: bold; }
+  .flow-arrow { font-size: 18px; color: #999; }
+  footer { text-align: center; font-size: 12px; color: #aaa; margin-top: 40px; }
+</style>
+</head>
+<body>
+
+<h1>ShopZen — E-Commerce App</h1>
+<p class="subtitle">Task 1: Wireframing & Low-Fidelity Design &nbsp;|&nbsp; CodeAlpha UI/UX Internship</p>
+
+<div style="text-align:center">
+  <span class="badge">LOW-FIDELITY WIREFRAMES</span>
+</div>
+
+<div class="info-panel">
+  <h2>Project Overview</h2>
+  <p><strong>App Name:</strong> ShopZen — A bold, modern e-commerce mobile app for fashion & lifestyle products.</p>
+  <p><strong>Target Users:</strong> 18–35 year-old urban shoppers who value fast browsing, easy discovery, and seamless checkout.</p>
+  <p><strong>Screens Wireframed:</strong> Splash / Onboarding · Home · Product Listing · Product Detail · Cart · Checkout · Order Confirmation</p>
+</div>
+
+<div style="max-width:860px; margin: 0 auto 40px;">
+  <div class="section-title">User Flow</div>
+  <div class="flow-row">
+    <div class="flow-box">Splash</div><div class="flow-arrow">→</div>
+    <div class="flow-box">Home</div><div class="flow-arrow">→</div>
+    <div class="flow-box">Listing</div><div class="flow-arrow">→</div>
+    <div class="flow-box">Detail</div><div class="flow-arrow">→</div>
+    <div class="flow-box">Cart</div><div class="flow-arrow">→</div>
+    <div class="flow-box">Checkout</div><div class="flow-arrow">→</div>
+    <div class="flow-box">Confirmation</div>
+  </div>
+</div>
+
+<!-- SCREENS -->
+<div style="max-width:900px; margin: 0 auto;">
+
+  <div class="section-title">Screen Wireframes</div>
+  <div class="screens-row">
+
+    <!-- Screen 1: Splash -->
+    <div class="screen-wrap">
+      <div class="screen-label">1. Splash</div>
+      <div class="phone">
+        <div class="notch"></div>
+        <div style="height:50px"></div>
+        <div style="display:flex;justify-content:center;margin-bottom:16px">
+          <div class="wf-circle" style="width:72px;height:72px;font-size:12px;font-weight:bold;background:#333;color:#fff">Logo</div>
+        </div>
+        <div class="wf-bar dark" style="width:80%;margin:0 auto 8px;height:18px;border-radius:4px"></div>
+        <div class="wf-bar" style="width:55%;margin:0 auto 32px;height:10px;border-radius:4px"></div>
+        <div class="wf-btn" style="margin:0 16px 10px">Get Started</div>
+        <div class="wf-btn outline" style="margin:0 16px">Sign In</div>
+      </div>
+      <div class="annotation">App logo, tagline,<br>CTA buttons</div>
+    </div>
+
+    <!-- Screen 2: Home -->
+    <div class="screen-wrap">
+      <div class="screen-label">2. Home</div>
+      <div class="phone">
+        <div class="notch"></div>
+        <!-- Top bar -->
+        <div class="row" style="align-items:center;margin-bottom:10px">
+          <div class="wf-bar dark" style="width:70px;height:14px;border-radius:3px;margin:0"></div>
+          <div style="flex:1"></div>
+          <div class="wf-circle" style="width:26px;height:26px"></div>
+        </div>
+        <!-- Search -->
+        <div class="wf-box" style="height:30px;margin-bottom:10px;border-radius:15px">🔍 Search products...</div>
+        <!-- Banner -->
+        <div class="wf-box img" style="height:80px;margin-bottom:10px">SALE BANNER</div>
+        <!-- Categories -->
+        <div class="wf-bar" style="width:60px;height:9px;margin-bottom:6px"></div>
+        <div class="row" style="margin-bottom:10px">
+          <div class="wf-circle" style="width:40px;height:40px;font-size:8px">Cat</div>
+          <div class="wf-circle" style="width:40px;height:40px;font-size:8px">Cat</div>
+          <div class="wf-circle" style="width:40px;height:40px;font-size:8px">Cat</div>
+          <div class="wf-circle" style="width:40px;height:40px;font-size:8px">Cat</div>
+        </div>
+        <!-- Products -->
+        <div class="wf-bar" style="width:80px;height:9px;margin-bottom:6px"></div>
+        <div class="grid-2">
+          <div class="wf-box img" style="height:70px;font-size:8px">IMG</div>
+          <div class="wf-box img" style="height:70px;font-size:8px">IMG</div>
+        </div>
+        <div class="wf-nav">
+          <div class="wf-nav-item"><div class="wf-nav-icon active"></div><div class="wf-nav-text" style="background:#333"></div></div>
+          <div class="wf-nav-item"><div class="wf-nav-icon"></div><div class="wf-nav-text"></div></div>
+          <div class="wf-nav-item"><div class="wf-nav-icon"></div><div class="wf-nav-text"></div></div>
+          <div class="wf-nav-item"><div class="wf-nav-icon"></div><div class="wf-nav-text"></div></div>
+        </div>
+      </div>
+      <div class="annotation">Search, banner, categories,<br>product grid, bottom nav</div>
+    </div>
+
+    <!-- Screen 3: Product Listing -->
+    <div class="screen-wrap">
+      <div class="screen-label">3. Product Listing</div>
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="row" style="align-items:center;margin-bottom:10px">
+          <div class="wf-box" style="width:20px;height:20px;margin:0;border-radius:4px;font-size:9px">←</div>
+          <div class="wf-bar dark" style="flex:1;height:13px;margin:0 8px;border-radius:3px"></div>
+          <div class="wf-box" style="width:20px;height:20px;margin:0;border-radius:4px;font-size:9px">⚙</div>
+        </div>
+        <!-- Filter chips -->
+        <div class="row" style="margin-bottom:10px">
+          <div class="wf-box" style="height:20px;border-radius:10px;font-size:8px">All</div>
+          <div class="wf-box" style="height:20px;border-radius:10px;font-size:8px">Men</div>
+          <div class="wf-box" style="height:20px;border-radius:10px;font-size:8px">Women</div>
+          <div class="wf-box" style="height:20px;border-radius:10px;font-size:8px">Kids</div>
+        </div>
+        <!-- Product cards 2-col -->
+        <div class="grid-2">
+          <div>
+            <div class="wf-box img" style="height:65px"></div>
+            <div class="wf-bar" style="height:8px;margin-top:4px;width:90%"></div>
+            <div class="wf-bar dark" style="height:8px;margin-top:4px;width:50%"></div>
+          </div>
+          <div>
+            <div class="wf-box img" style="height:65px"></div>
+            <div class="wf-bar" style="height:8px;margin-top:4px;width:90%"></div>
+            <div class="wf-bar dark" style="height:8px;margin-top:4px;width:50%"></div>
+          </div>
+          <div>
+            <div class="wf-box img" style="height:65px"></div>
+            <div class="wf-bar" style="height:8px;margin-top:4px;width:90%"></div>
+            <div class="wf-bar dark" style="height:8px;margin-top:4px;width:50%"></div>
+          </div>
+          <div>
+            <div class="wf-box img" style="height:65px"></div>
+            <div class="wf-bar" style="height:8px;margin-top:4px;width:90%"></div>
+            <div class="wf-bar dark" style="height:8px;margin-top:4px;width:50%"></div>
+          </div>
+        </div>
+        <div class="wf-nav">
+          <div class="wf-nav-item"><div class="wf-nav-icon"></div><div class="wf-nav-text"></div></div>
+          <div class="wf-nav-item"><div class="wf-nav-icon active"></div><div class="wf-nav-text" style="background:#333"></div></div>
+          <div class="wf-nav-item"><div class="wf-nav-icon"></div><div class="wf-nav-text"></div></div>
+          <div class="wf-nav-item"><div class="wf-nav-icon"></div><div class="wf-nav-text"></div></div>
+        </div>
+      </div>
+      <div class="annotation">Filter chips, 2-col product grid<br>with name & price</div>
+    </div>
+
+    <!-- Screen 4: Product Detail -->
+    <div class="screen-wrap">
+      <div class="screen-label">4. Product Detail</div>
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="wf-box img" style="height:110px;margin-bottom:8px;border-radius:10px">PRODUCT IMAGE</div>
+        <!-- Thumbnail row -->
+        <div class="row" style="margin-bottom:8px">
+          <div class="wf-box img" style="height:36px;border-radius:6px"></div>
+          <div class="wf-box img" style="height:36px;border-radius:6px"></div>
+          <div class="wf-box img" style="height:36px;border-radius:6px"></div>
+          <div class="wf-box img" style="height:36px;border-radius:6px"></div>
+        </div>
+        <div class="wf-bar dark" style="width:80%;height:13px;margin-bottom:5px;border-radius:3px"></div>
+        <div class="wf-bar" style="width:40%;height:10px;margin-bottom:8px;border-radius:3px"></div>
+        <!-- Size picker -->
+        <div class="wf-bar" style="width:50px;height:8px;margin-bottom:5px"></div>
+        <div class="row" style="margin-bottom:8px">
+          <div class="wf-box" style="height:22px;border-radius:4px;font-size:9px">XS</div>
+          <div class="wf-box" style="height:22px;border-radius:4px;font-size:9px;background:#333;color:#fff;border-color:#333">S</div>
+          <div class="wf-box" style="height:22px;border-radius:4px;font-size:9px">M</div>
+          <div class="wf-box" style="height:22px;border-radius:4px;font-size:9px">L</div>
+          <div class="wf-box" style="height:22px;border-radius:4px;font-size:9px">XL</div>
+        </div>
+        <div class="wf-bar" style="width:100%;height:7px;margin-bottom:4px"></div>
+        <div class="wf-bar" style="width:85%;height:7px;margin-bottom:10px"></div>
+        <div class="row">
+          <div class="wf-btn outline" style="width:40px;flex:none">♡</div>
+          <div class="wf-btn" style="flex:1">Add to Cart</div>
+        </div>
+      </div>
+      <div class="annotation">Images, thumbnails, size picker,<br>description, add to cart</div>
+    </div>
+
+    <!-- Screen 5: Cart -->
+    <div class="screen-wrap">
+      <div class="screen-label">5. Cart</div>
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="wf-bar dark" style="width:60px;height:14px;margin-bottom:12px;border-radius:3px"></div>
+        <!-- Cart items -->
+        <div class="row" style="border:1.5px solid #ddd;border-radius:8px;padding:8px;margin-bottom:8px;align-items:center">
+          <div class="wf-box img" style="width:50px;height:50px;flex:none;border-radius:6px;margin:0"></div>
+          <div style="flex:1;padding-left:8px">
+            <div class="wf-bar" style="height:8px;width:90%;margin-bottom:5px"></div>
+            <div class="wf-bar dark" style="height:8px;width:50%;margin-bottom:5px"></div>
+            <div class="row" style="margin:0;align-items:center;gap:4px">
+              <div class="wf-box" style="width:22px;height:22px;margin:0;font-size:11px">−</div>
+              <div class="wf-bar" style="width:18px;height:22px;margin:0;border-radius:3px"></div>
+              <div class="wf-box" style="width:22px;height:22px;margin:0;font-size:11px">+</div>
+            </div>
+          </div>
+        </div>
+        <div class="row" style="border:1.5px solid #ddd;border-radius:8px;padding:8px;margin-bottom:12px;align-items:center">
+          <div class="wf-box img" style="width:50px;height:50px;flex:none;border-radius:6px;margin:0"></div>
+          <div style="flex:1;padding-left:8px">
+            <div class="wf-bar" style="height:8px;width:90%;margin-bottom:5px"></div>
+            <div class="wf-bar dark" style="height:8px;width:50%;margin-bottom:5px"></div>
+            <div class="row" style="margin:0;align-items:center;gap:4px">
+              <div class="wf-box" style="width:22px;height:22px;margin:0;font-size:11px">−</div>
+              <div class="wf-bar" style="width:18px;height:22px;margin:0;border-radius:3px"></div>
+              <div class="wf-box" style="width:22px;height:22px;margin:0;font-size:11px">+</div>
+            </div>
+          </div>
+        </div>
+        <!-- Promo input -->
+        <div class="wf-box" style="height:28px;margin-bottom:8px;border-radius:6px;font-size:9px">Promo code</div>
+        <!-- Summary -->
+        <div style="border-top:1.5px solid #ddd;padding-top:8px">
+          <div class="row" style="margin-bottom:4px"><div class="wf-bar" style="width:60px;height:8px;margin:0"></div><div class="wf-bar dark" style="width:50px;height:8px;margin:0;margin-left:auto"></div></div>
+          <div class="row" style="margin-bottom:8px"><div class="wf-bar dark" style="width:50px;height:10px;margin:0"></div><div class="wf-bar dark" style="width:60px;height:10px;margin:0;margin-left:auto"></div></div>
+          <div class="wf-btn">Proceed to Checkout</div>
+        </div>
+      </div>
+      <div class="annotation">Cart items, quantity controls,<br>promo code, order summary</div>
+    </div>
+
+    <!-- Screen 6: Checkout -->
+    <div class="screen-wrap">
+      <div class="screen-label">6. Checkout</div>
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="wf-bar dark" style="width:70px;height:14px;margin-bottom:10px;border-radius:3px"></div>
+        <!-- Progress steps -->
+        <div class="row" style="margin-bottom:12px;align-items:center">
+          <div class="wf-circle" style="width:22px;height:22px;font-size:8px;background:#333;color:#fff;border-color:#333">1</div>
+          <div style="flex:1;height:2px;background:#333"></div>
+          <div class="wf-circle" style="width:22px;height:22px;font-size:8px;background:#333;color:#fff;border-color:#333">2</div>
+          <div style="flex:1;height:2px;background:#ccc"></div>
+          <div class="wf-circle" style="width:22px;height:22px;font-size:8px">3</div>
+        </div>
+        <div class="wf-bar" style="width:70px;height:8px;margin-bottom:6px"></div>
+        <div class="wf-box" style="height:26px;margin-bottom:6px;border-radius:5px;font-size:9px">Full name</div>
+        <div class="wf-box" style="height:26px;margin-bottom:6px;border-radius:5px;font-size:9px">Phone number</div>
+        <div class="wf-box" style="height:26px;margin-bottom:10px;border-radius:5px;font-size:9px">Delivery address</div>
+        <div class="wf-bar" style="width:90px;height:8px;margin-bottom:6px"></div>
+        <div class="row" style="margin-bottom:10px">
+          <div class="wf-box" style="height:30px;border-radius:6px;font-size:9px">💳 Card</div>
+          <div class="wf-box" style="height:30px;border-radius:6px;font-size:9px">📱 UPI</div>
+          <div class="wf-box" style="height:30px;border-radius:6px;font-size:9px">💰 COD</div>
+        </div>
+        <div class="wf-btn">Place Order</div>
+      </div>
+      <div class="annotation">Step indicator, address form,<br>payment options, place order</div>
+    </div>
+
+    <!-- Screen 7: Confirmation -->
+    <div class="screen-wrap">
+      <div class="screen-label">7. Confirmation</div>
+      <div class="phone">
+        <div class="notch"></div>
+        <div style="height:30px"></div>
+        <div style="display:flex;justify-content:center;margin-bottom:10px">
+          <div class="wf-circle" style="width:60px;height:60px;font-size:22px;background:#333;color:#fff">✓</div>
+        </div>
+        <div class="wf-bar dark" style="width:75%;margin:0 auto 6px;height:14px;border-radius:3px"></div>
+        <div class="wf-bar" style="width:55%;margin:0 auto 20px;height:9px;border-radius:3px"></div>
+        <!-- Order summary box -->
+        <div style="border:1.5px solid #ddd;border-radius:8px;padding:10px;margin-bottom:12px">
+          <div class="row" style="margin-bottom:4px"><div class="wf-bar" style="width:70px;height:8px;margin:0"></div><div class="wf-bar dark" style="width:80px;height:8px;margin:0;margin-left:auto"></div></div>
+          <div class="row" style="margin-bottom:4px"><div class="wf-bar" style="width:60px;height:8px;margin:0"></div><div class="wf-bar" style="width:60px;height:8px;margin:0;margin-left:auto"></div></div>
+          <div class="row"><div class="wf-bar" style="width:50px;height:8px;margin:0"></div><div class="wf-bar dark" style="width:50px;height:8px;margin:0;margin-left:auto"></div></div>
+        </div>
+        <div class="wf-btn" style="margin-bottom:8px">Track Order</div>
+        <div class="wf-btn outline">Continue Shopping</div>
+      </div>
+      <div class="annotation">Success icon, order details,<br>track & continue buttons</div>
+    </div>
+
+  </div><!-- end screens-row -->
+
+  <!-- Design Notes -->
+  <div class="section-title">Design Notes & Annotations</div>
+  <div class="info-panel">
+    <table style="width:100%;border-collapse:collapse;font-size:13px">
+      <thead>
+        <tr style="background:#f0f0f0">
+          <th style="text-align:left;padding:8px;border:1px solid #ddd">Screen</th>
+          <th style="text-align:left;padding:8px;border:1px solid #ddd">Key Components</th>
+          <th style="text-align:left;padding:8px;border:1px solid #ddd">UX Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:8px;border:1px solid #ddd">Splash</td><td style="padding:8px;border:1px solid #ddd">Logo, tagline, CTA</td><td style="padding:8px;border:1px solid #ddd">Skip onboarding option for returning users</td></tr>
+        <tr><td style="padding:8px;border:1px solid #ddd">Home</td><td style="padding:8px;border:1px solid #ddd">Search, banner, categories, grid</td><td style="padding:8px;border:1px solid #ddd">Personalized recommendations above fold</td></tr>
+        <tr><td style="padding:8px;border:1px solid #ddd">Listing</td><td style="padding:8px;border:1px solid #ddd">Filter chips, 2-col grid</td><td style="padding:8px;border:1px solid #ddd">Sort & filter persistent at top</td></tr>
+        <tr><td style="padding:8px;border:1px solid #ddd">Detail</td><td style="padding:8px;border:1px solid #ddd">Images, size, add to cart</td><td style="padding:8px;border:1px solid #ddd">Sticky bottom bar for Add to Cart CTA</td></tr>
+        <tr><td style="padding:8px;border:1px solid #ddd">Cart</td><td style="padding:8px;border:1px solid #ddd">Item list, qty, promo, total</td><td style="padding:8px;border:1px solid #ddd">Swipe to remove; inline quantity editing</td></tr>
+        <tr><td style="padding:8px;border:1px solid #ddd">Checkout</td><td style="padding:8px;border:1px solid #ddd">Step progress, address, payment</td><td style="padding:8px;border:1px solid #ddd">3-step progress; save address for future</td></tr>
+        <tr><td style="padding:8px;border:1px solid #ddd">Confirmation</td><td style="padding:8px;border:1px solid #ddd">Success, order info, track</td><td style="padding:8px;border:1px solid #ddd">Clear success state; order ID prominent</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>
+
+<footer>CodeAlpha UI/UX Internship · Task 1: Wireframing · ShopZen E-Commerce App</footer>
+</body>
+</html>
